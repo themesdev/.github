@@ -16,7 +16,7 @@ icon set, and an MCP server that installs all of it from your editor. No account
 | [**icons**](https://github.com/themesdev/icons) | 150 SVG icons in the Corner style, Lucide names, React drop-in | `npm i @themesdev/icons-react` |
 | [**recto**](https://github.com/themesdev/recto) | Blog template for Next.js and Sanity, with visual editing | [Demo](https://recto.themes.dev) |
 | [**recto-astro**](https://github.com/themesdev/recto-astro) | The same blog template for Astro and Sanity | [Demo](https://recto-astro.themes.dev) |
-| [**medusa-nextjs-storefront**](https://github.com/themesdev/medusa-nextjs-storefront) | Online shop for Medusa v2 on Next.js: products, bag, checkout and orders. Runs as a demo without a backend | [Read more](https://www.themes.dev/medusa-storefront/?ref=github-org) |
+| [**medusa-nextjs-storefront**](https://github.com/themesdev/medusa-nextjs-storefront) | Online shop for Medusa v2 on Next.js: products, bag, checkout and orders. Runs as a demo without a backend | [Demo](https://medusa.themes.dev) |
 | [**hugo-theme-quire**](https://github.com/themesdev/hugo-theme-quire) | Tailwind CSS v4 blog theme for Hugo, works with Hugo alone | [Demo](https://quire.themes.dev) |
 
 If one of these saves you time, a ⭐ on the repo is the best way to help other people find it.

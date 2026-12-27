@@ -4,8 +4,8 @@
 
 # themes.dev
 
-Free, MIT-licensed building blocks for websites: shadcn/ui blocks and page templates, Astro, Next.js and Hugo themes, an
-icon set, and an MCP server that installs all of it from your editor. No account, no key.
+Free, MIT-licensed building blocks for websites: shadcn/ui blocks and page templates, Astro, Next.js, Nuxt and Hugo themes,
+an icon set, and an MCP server that installs all of it from your editor. No account, no key.
 
 ## Open source
 
@@ -17,6 +17,8 @@ icon set, and an MCP server that installs all of it from your editor. No account
 | [**recto**](https://github.com/themesdev/recto) | Blog template for Next.js and Sanity, with visual editing | [Demo](https://recto.themes.dev) |
 | [**recto-astro**](https://github.com/themesdev/recto-astro) | The same blog template for Astro and Sanity | [Demo](https://recto-astro.themes.dev) |
 | [**medusa-nextjs-storefront**](https://github.com/themesdev/medusa-nextjs-storefront) | Online shop for Medusa v2 on Next.js: products, bag, checkout and orders. Runs as a demo without a backend | [Demo](https://medusa.themes.dev) |
+| [**medusa-astro-storefront**](https://github.com/themesdev/medusa-astro-storefront) | The same kind of shop on Astro: products, bag, checkout and accounts, on Cloudflare Workers | [Demo](https://medusa-astro.themes.dev) |
+| [**nuxt-shadcn-vue-starter**](https://github.com/themesdev/nuxt-shadcn-vue-starter) | Company website on Nuxt 4, shadcn-vue and Nuxt Content: pricing, blog and a contact form that works | [Demo](https://nuxt-starter.themes.dev) |
 | [**hugo-theme-quire**](https://github.com/themesdev/hugo-theme-quire) | Tailwind CSS v4 blog theme for Hugo, works with Hugo alone | [Demo](https://quire.themes.dev) |
 
 If one of these saves you time, a ⭐ on the repo is the best way to help other people find it.
